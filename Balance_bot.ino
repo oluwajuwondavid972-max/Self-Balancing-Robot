@@ -35,7 +35,7 @@ const double BALANCE_ANGLE = 178.90;
 double Kp = 8.5;
 double Ki = 250.0;
 double Kd = 0.8;
-
+// parameters subject to change in the testing stage
 // ==========================================
 // PID VARIABLES
 // ==========================================
